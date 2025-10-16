@@ -1,0 +1,14 @@
+
+
+how to run query !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+.\venv\Scripts\python.exe src/main.py --query "tell me ....."
+
+
+how to run the fetcher !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+.\venv\Scripts\python.exe src/main.py --max-emails 5
+
+check how many emails there is in the chroma_db!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+.\venv\Scripts\python.exe src/check_db.py

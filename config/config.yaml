@@ -1,0 +1,29 @@
+gmail:
+  scopes:
+    - https://www.googleapis.com/auth/gmail.readonly
+  max_results: 500  # Max emails per fetch
+  labels:
+    - INBOX
+    # - SENT  # Commented out to avoid duplicates (emails sent to yourself)
+    # Add more labels as needed
+
+processing:
+  chunk_size: 500
+  chunk_overlap: 50
+  min_chunk_size: 100
+  remove_signatures: true
+  remove_quoted_text: true
+
+embeddings:
+  model: "all-MiniLM-L6-v2"  # Fast, good quality
+  # Alternative: "all-mpnet-base-v2"  # Slower, better quality
+  batch_size: 32
+
+vector_store:
+  type: "chromadb"
+  path: "./data/chroma_db"
+  collection_name: "email_embeddings"
+
+rag:
+  top_k: 5  # Number of relevant emails to retrieve
+  similarity_threshold: 0.7
